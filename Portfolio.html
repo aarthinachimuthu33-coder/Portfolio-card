@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarthi | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #10152f, #252e59);
+    color: white;
+    transition: 0.4s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 25px;
+}
+
+#themeBtn {
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+.profile {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00e5ff, #8a5cff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    font-weight: bold;
+    color: #10152f;
+}
+
+.profile h1 {
+    margin-top: 15px;
+    font-size: 32px;
+}
+
+.profile h3 {
+    color: #00e5ff;
+    margin: 10px;
+}
+
+.profile p {
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 5px;
+    background: #00cce5;
+    color: #10152f;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    margin-top: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #00e5ff;
+    padding-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill p {
+    margin-bottom: 7px;
+}
+
+.progress {
+    background: #444b6b;
+    height: 9px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    background: linear-gradient(90deg, #00e5ff, #8a5cff);
+    border-radius: 10px;
+}
+
+.project {
+    background: rgba(255,255,255,0.06);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.project h3 {
+    margin-bottom: 8px;
+}
+
+.project span {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 12px;
+    background: #00cce5;
+    color: #10152f;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.social {
+    margin-top: 15px;
+}
+
+.social a {
+    color: #00e5ff;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+
+body.light {
+    background: #eef2ff;
+    color: #20233b;
+}
+
+body.light .card,
+body.light .profile {
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+body.light .project {
+    background: #edf0fa;
+}
+
+body.light .project h3 {
+    color: #20233b;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+
+    .profile h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .btn {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2 class="logo">MyPortfolio</h2>
+    <button id="themeBtn">🌙</button>
+</header>
+
+<div class="container">
+    <section class="profile">
+
+        <div class="avatar">A</div>
+
+        <h1>Aarthi N</h1>
+        <h3>Full Stack Developer</h3>
+
+        <p>
+            Computer Science Engineering Student
+            passionate about web development,
+            programming and technology.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </section>
+    <section class="card">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science Engineering student
+            at Jai Shriram Engineering College.
+            I enjoy developing creative websites and
+            solving real-world problems using technology.
+            My goal is to become a Full Stack Developer.
+        </p>
+
+    </section>
+
+    <section class="card">
+
+        <h2>My Skills</h2>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="progress">
+                <div style="width:90%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="progress">
+                <div style="width:85%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="progress">
+                <div style="width:75%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Java</p>
+            <div class="progress">
+                <div style="width:85%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>React.js</p>
+            <div class="progress">
+                <div style="width:70%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Python & SQL</p>
+            <div class="progress">
+                <div style="width:65%"></div>
+            </div>
+        </div>
+
+    </section>
+    <section class="card">
+
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>
+                Developed using Java to add, delete and
+                manage student details efficiently.
+            </p>
+            <span>Java</span>
+        </div>
+
+        <div class="project">
+            <h3>Department Store Billing System</h3>
+            <p>
+                A Java-based application to calculate bills
+                and manage store transactions.
+            </p>
+            <span>Java</span>
+        </div>
+
+        <div class="project">
+            <h3>AI-Based Toxic Gas Detection</h3>
+            <p>
+                A smart system to detect toxic gas leaks
+                and provide emergency alerts.
+            </p>
+            <span>AI | IoT | Sensors</span>
+        </div>
+
+    </section>
+    <section class="card">
+
+        <h2>Education</h2>
+
+        <h3>B.E Computer Science and Engineering</h3>
+
+        <p>Jai Shriram Engineering College</p>
+        <p>2023 - 2027</p>
+        <p>CGPA: 8.4 / 10</p>
+
+    </section>
+    <section class="card" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>📧 Email: yourmail@gmail.com</p>
+        <p>📍 Location: Tamil Nadu, India</p>
+
+        <div class="social">
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Aarthi N | All Rights Reserved</p>
+</footer>
+
+<script>
+
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", function() {
+
+    document.body.classList.toggle("light");
+
+    if (document.body.classList.contains("light")) {
+        themeBtn.innerHTML = "☀️";
+    } else {
+        themeBtn.innerHTML = "🌙";
+    }
+
+});
+
+</script>
+
+</body>
+</html>
